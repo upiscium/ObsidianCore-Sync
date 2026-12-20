@@ -1,5 +1,13 @@
 # ObsidianCore Sync
 
+> [!IMPORTANT]
+> **このリポジトリは移転しました（2026-12-20）。** 開発は [`upiscium/obsidian-core-plugins`](https://github.com/upiscium/obsidian-core-plugins) の `plugins/sync` で続けています（コミット履歴ごと取り込み済み）。このリポジトリはアーカイブ済みで、更新しません。
+>
+> - プラグイン ID `vaultsync`、`data.json`、`private/`、リモートの `.vaultsync/history/`、Nextcloud Bridge は変わりません。入れ替えても設定・状態・履歴はそのまま使えます。
+> - BRAT では、リポジトリ `upiscium/obsidian-core-plugins` を、版 `sync-<版>-dev.<番号>.g<SHA7桁>`（Releases の最新の `sync-` で始まるもの）で、"Add Beta plugin with frozen version" から追加してください。旧リポジトリの BRAT のエントリは外してください（外さないと、旧版 `0.3.1` へ戻される場合があります）。
+> - 既存のリリース（`v0.3.1` まで）とその配布物は、このリポジトリに残します。
+
+
 ObsidianCore Sync（旧表示名VaultSync）は、ObsidianのVaultをWebDAV経由で同期する独立したプラグインです。ObsidianCoreとブランド名を揃えていますが、ObsidianCoreへの実行時依存はありません。Obsidian公式製品ではありません。Windows・Linux・Androidを対象に、通常のMarkdown／添付ファイルをWebDAVの専用フォルダと同期する構成です。
 
 配布はGitHubのみを対象とし、公式Community Pluginsディレクトリへの申請は予定していません。リポジトリは[`upiscium/ObsidianCore-Sync`](https://github.com/upiscium/ObsidianCore-Sync)、配布物と公開状況は[GitHub Releases](https://github.com/upiscium/ObsidianCore-Sync/releases)を確認してください。ソースをローカルでビルドしただけではリリースは公開されません。
